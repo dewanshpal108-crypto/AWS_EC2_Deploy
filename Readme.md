@@ -1,3 +1,8 @@
+# Steps 
+1.fork it or clone then run this command in terminal "npm install"
+2.then run "npm run dev" 
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
