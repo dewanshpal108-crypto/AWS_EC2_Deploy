@@ -1,6 +1,24 @@
-# Steps 
-1.fork it or clone then run this command in terminal "npm install"
-2.then run "npm run dev" 
+# Music Player
+![Alt text](images/Cover.png "Optional Hover Title")
+## Getting Started
+
+Follow these steps to set up and run the project locally:
+
+1. **Fork or clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd <repository-folder>
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
 
 
 # React + Vite
