@@ -1,5 +1,5 @@
 # Music Player
-![Alt text](images/Cover.png "Optional Hover Title")
+![Alt text](public/images/Cover.png "Optional Hover Title")
 ## Getting Started
 
 Follow these steps to set up and run the project locally:
